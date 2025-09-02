@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Description</title>
+</head>
+<body>
+    <script>
+        let choice=String(prompt("Enter your grade"));
+        let c=choice.trim().toUpperCase();
+        switch(c){
+            
+            case 'A':console.log("excellent");
+            break;
+            case 'B':console.log("Good");
+            break;
+            case 'C':console.log("Average");
+            break;
+            case 'D':console.log("Poor");
+            break;
+            case 'F':console.log("Fail....");
+            break;
+            default:console.log("Invalid choice.")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormInputValidation</title>
+</head>
+<body>
+    <script>
+        let age=34;
+        try{
+            if(age<=0){
+                throw new "age cannot be negative"
+            }
+            else if(isNaN(age)){
+                throw new "age must be number"
+            }
+            else{
+                console.log("Age is valid..")
+            }
+        }
+        catch(error){
+            console.log(error.message);
+        }
+    </script>
+</body>
+</html>
